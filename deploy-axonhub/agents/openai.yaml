@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deploy AxonHub"
+  short_description: "Deploy, upgrade, and operate AxonHub safely"
+  default_prompt: "Use $deploy-axonhub to plan and perform a safe AxonHub deployment."
